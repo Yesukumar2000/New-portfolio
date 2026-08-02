@@ -43,13 +43,13 @@ const Projects = () => {
       subtitle: 'Full-Stack E-Commerce Website',
       role: 'Full Stack Developer — End-to-end development from cart to checkout',
       icon: 'fa-shopping-cart',
-      image: null,
+      image: "/images/cowells.png",
       tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'HTML', 'CSS'],
       points: [
         'Built full-stack e-commerce with dynamic banners, cart, and checkout flow',
         'Integrated 4 payment gateways: PayPal, Stripe, Razorpay, Worldpay',
       ],
-      liveUrl: null,
+      liveUrl: "https://cowells.com/",
       githubUrl: 'https://github.com/yesukumar2000',
     },
     {
